@@ -1,4 +1,4 @@
-# Bank Management System
+# ATM-Management-System
 
 ![Java](https://img.shields.io/badge/Java-Swing-007396?logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)
